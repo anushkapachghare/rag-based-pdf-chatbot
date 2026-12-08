@@ -83,7 +83,8 @@ streamlit run app.py
 
 ## 📸 Screenshots
 
-Screenshots will be added here.
+<img width="933" height="868" alt="image" src="https://github.com/user-attachments/assets/a5618f8a-f3ee-4e77-b6dd-51fd8f11faab" />
+
 
 ## 🔮 Future Improvements
 
